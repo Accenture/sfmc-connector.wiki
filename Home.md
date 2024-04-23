@@ -18,6 +18,7 @@ NOTE: checkout [this repository](https://github.com/Accenture/sfmc-connector/tre
   - Name = MKTCustomConnector
   - URL = Add auth url in format "https://TENANTID.auth.marketingcloudapis.com"
   - Generate Auth Header = false
+  - Allow Formulas in HTTP Body = true
 - Add External Credential to Permission Set
 - Create Remote Site Settings for
   - REST - example https://TENANTID.rest.marketingcloudapis.com
